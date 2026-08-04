@@ -1,29 +1,573 @@
-<h1 align="center">Hi 👋, I'm Muhammad Alyaan Amir</h1>
-<h3 align="center">A passionate AI developer from Pakistan</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=250&section=header&text=Alyaan%20Amir&fontSize=60&fontColor=FFFFFF&fontAlignY=35&desc=%E2%9A%A1%20Crafting%20Intelligent%20Systems%20That%20Scale%20%E2%9A%A1&descSize=20&descAlignY=55&descColor=C4B5FD&animation=scaleIn"/>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=alyaankhan&label=Profile%20views&color=0e75b6&style=flat" alt="alyaankhan" /> </p>
-
-- 👨‍💻 All of my projects are available at [https://alyaankhan.github.io/Alyaan_portfolio/](https://alyaankhan.github.io/Alyaan_portfolio/)
-
-- 💬 Ask me about **👋 Hello! I'm Muhammad Alyaan, a passionate and dedicated Computer Science graduate with a strong foundation in software development and artificial intelligence. My journey in programming has been shaped by building diverse and challenging projects—from a classic Snake game built with Pygame to a cutting-edge web application, Dream Oracle Textgram, which transforms text into images using AI and the Stack GAN model. As an Associate Software Engineer, I bring a growing skill set in Python development, front-end engineering, and machine learning. My expertise spans technologies such as Python, React.js, Flask, and SQL databases, with a deep interest in generative AI and data-driven applications. I’m also gaining hands-on experience in training machine learning models to solve real-world problems. In addition to my technical work, I have experience teaching web and mobile app development at Riphah International College, and I actively freelance on web and Python projects. I take pride in writing clean, maintainable code and crafting secure, user-friendly solutions.**
-
-- 📫 How to reach me **muhammadalyaan665@gmail.com**
-
-- 📄 Know about my experiences [https://alyaankhan.github.io/Portfolio_Repo/Muhammad-ALyaan-CV.pdf](https://alyaankhan.github.io/Portfolio_Repo/Muhammad-ALyaan-CV.pdf)
-
-- ⚡ Fun fact **🧠 Fun Fact: I can be stubbornly persistent when it comes to solving problems—once I start debugging or chasing down a tricky bug, I won't stop until I’ve cracked it. I see challenges as puzzles waiting to be solved, and I genuinely enjoy the process of figuring things out.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muhammad alyaan amir" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad alyaan amir" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/fun with python" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="fun with python" height="30" width="40" /></a>
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=70&lines=%F0%9F%94%A5+Senior+Backend+Developer+%7C+AI+Engineer;%F0%9F%A7%A0+LangChain+%7C+LangGraph+%7C+RAG+%7C+AI+Agents;%F0%9F%9A%80+Django+%7C+FastAPI+%7C+Python+%7C+Cloud;%F0%9F%92%A1+Turning+Complex+Problems+into+Elegant+Code" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ionicframework.com" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Ionic_Logo.svg" alt="ionic" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<br/>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=alyaankhan&show_icons=true&locale=en&layout=compact" alt="alyaankhan" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=alyaankhan&show_icons=true&locale=en" alt="alyaankhan" /></p>
+[![LinkedIn](https://img.shields.io/badge/-%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://pk.linkedin.com/in/muhammad-alyaan-amir-2607ba31a)&nbsp;&nbsp;
+[![GitHub](https://img.shields.io/badge/-%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlyaanKhan)&nbsp;&nbsp;
+[![Gmail](https://img.shields.io/badge/-%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadalyaan665@gmail.com)&nbsp;&nbsp;
+[![Portfolio](https://img.shields.io/badge/-%20Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alyaankhan.github.io/Alyaan_portfolio/)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=alyaankhan&" alt="alyaankhan" /></p>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=AlyaanKhan&label=PROFILE+VIEWS&color=7C3AED&style=flat-square&labelColor=0D1117"/>
+&nbsp;
+<img src="https://img.shields.io/github/followers/AlyaanKhan?logo=github&style=flat-square&color=7C3AED&labelColor=0D1117"/>
+&nbsp;
+<img src="https://img.shields.io/github/stars/AlyaanKhan?affiliations=OWNER&style=flat-square&color=7C3AED&labelColor=0D1117"/>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<br/>
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> &nbsp;About Me
+
+<br/>
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
+
+I'm a **Senior Backend Developer & AI Engineer** based in **Lahore, Pakistan**, passionate about building intelligent software that solves real-world problems.
+
+With deep expertise in **Python, Django, and FastAPI**, I architect high-performance backend systems that power production applications at scale. On the AI side, I specialize in **LangChain, LangGraph, RAG pipelines, and AI Agents** — building systems that don't just use AI, but think with it.
+
+Currently at **Coder Crew**, I lead backend architecture and AI integrations for enterprise clients. Previously, I've built AI products at **Turing** and **Hubble42**, and contributed to full-stack projects at **Social Swirl**.
+
+**What drives me:** I love the intersection of clean architecture and cutting-edge AI. Whether it's designing a multi-agent workflow, optimizing a RAG pipeline, or scaling an API to handle millions of requests — I'm in my element when the problem is hard and the solution needs to be elegant.
+
+<br clear="right"/>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<br/>
+
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30"> &nbsp;Tech Arsenal
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" colspan="2">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+### ⚙️ Languages & Backend
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,nodejs,express&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/DRF-092E20?style=for-the-badge&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white"/>
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+### 🤖 AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI_Agents-06B6D4?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-0F172A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prompt_Eng-F59E0B?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Fine--tuning-EF4444?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Embeddings-8B5CF6?style=for-the-badge&logoColor=white"/>
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+### 🗄️ Databases & Vector Stores
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,sqlite&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/FAISS-3B82F6?style=for-the-badge&logo=meta&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+### ☁️ Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux,git,github,githubactions,nginx&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CI/CD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/OAuth2-EB5424?style=for-the-badge&logo=auth0&logoColor=white"/>
+
+</td>
+<td align="center" width="50%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+### 🎨 Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind,html,css&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" colspan="2">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+### 🛠️ Daily Drivers
+
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,postman,figma&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Cursor_AI-000000?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97706?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker_Desktop-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<br/>
+
+## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> &nbsp;What I Build
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<br/>
+
+<img src="https://media.giphy.com/media/gutZ5Pm6Xl62eIf5RZ/giphy.gif" width="80"/>
+
+<br/><br/>
+
+**Backend Systems**
+
+<img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+<sub>High-performance APIs, system design<br/>& scalable architecture</sub>
+
+<br/><br/>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<br/>
+
+<img src="https://media.giphy.com/media/LMcB8XospGZO8UQq87/giphy.gif" width="80"/>
+
+<br/><br/>
+
+**AI Agents & LLMs**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+
+<sub>Multi-agent workflows, LangGraph,<br/>MCP & production AI</sub>
+
+<br/><br/>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<br/>
+
+<img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="80"/>
+
+<br/><br/>
+
+**RAG Pipelines**
+
+<img src="https://img.shields.io/badge/Embeddings-8B5CF6?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vector_DB-000000?style=for-the-badge&logoColor=white"/>
+
+<sub>Vector search, semantic retrieval<br/>& knowledge systems</sub>
+
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<br/>
+
+<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="80"/>
+
+<br/><br/>
+
+**LLM Integration**
+
+<img src="https://img.shields.io/badge/Fine--tuning-EF4444?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prompt_Eng-F59E0B?style=for-the-badge&logoColor=black"/>
+
+<sub>Model fine-tuning, prompt design<br/>& enterprise AI deployment</sub>
+
+<br/><br/>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<br/>
+
+<img src="https://media.giphy.com/media/kH1DBkPNyZPOk0BxrM/giphy.gif" width="80"/>
+
+<br/><br/>
+
+**Cloud & DevOps**
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+<sub>CI/CD pipelines, containerization<br/>& cloud deployments</sub>
+
+<br/><br/>
+
+</td>
+<td align="center" width="33%">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<br/>
+
+<img src="https://media.giphy.com/media/juua9i2c4fWUR2Jhts/giphy.gif" width="80"/>
+
+<br/><br/>
+
+**AI Automation**
+
+<img src="https://img.shields.io/badge/Workflows-7C3AED?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/MCP-06B6D4?style=for-the-badge&logoColor=white"/>
+
+<sub>Intelligent automation, AI workflows<br/>& tool orchestration</sub>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<br/>
+
+## <img src="https://media.giphy.com/media/fYSnHlufseco8Fh93Z/giphy.gif" width="30"> &nbsp;Career Journey
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+<br/>
+
+<img src="https://img.shields.io/badge/🚀_PRESENT-7C3AED?style=for-the-badge&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=180&height=25&lines=Coder+Crew" />
+
+**Senior Backend Developer**
+
+<sub>Leading backend architecture<br/>& AI integrations for<br/>enterprise clients</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square&logoColor=white"/>
+
+<br/><br/>
+
+</td>
+<td align="center" width="25%">
+
+<br/>
+
+<img src="https://img.shields.io/badge/🌍_REMOTE-06B6D4?style=for-the-badge&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=180&height=25&lines=Turing" />
+
+**AI Developer**
+
+<sub>Building AI-powered<br/>products for global<br/>clients</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/AI-412991?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/LLMs-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+
+<br/><br/>
+
+</td>
+<td align="center" width="25%">
+
+<br/>
+
+<img src="https://img.shields.io/badge/📅_2024--2025-3B82F6?style=for-the-badge&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=180&height=25&lines=Hubble42" />
+
+**Assoc. Software Engineer**
+
+<sub>AI development &<br/>software engineering<br/>for tech products</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-7C3AED?style=flat-square&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+
+<br/><br/>
+
+</td>
+<td align="center" width="25%">
+
+<br/>
+
+<img src="https://img.shields.io/badge/📅_2024-10B981?style=for-the-badge&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=16&duration=3000&pause=1000&color=34D399&center=true&vCenter=true&width=180&height=25&lines=Social+Swirl" />
+
+**Python Django Developer**
+
+<sub>Full-stack web development<br/>& backend systems<br/>for social platforms</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/DRF-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+
+<br/><br/>
+
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<br/>
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> &nbsp;Featured Projects
+
+<br/>
+
+<div align="center">
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<h3 align="center">📄 DocuCraft AI</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge&logoColor=white"/>
+</p>
+
+<p align="center">AI-powered document generation platform that analyzes text, identifies content type, and recommends the best output format using NLP and LLMs.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Status-Completed-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Type-AI_Product-7C3AED?style=flat-square"/>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<h3 align="center">🤖 Dream Startup Generator</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+</p>
+
+<p align="center">Transforms dreams into startup ideas using AI. Features intelligent dream analysis, startup generation, and a modern React frontend.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Status-Completed-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Type-Full_Stack-06B6D4?style=flat-square"/>
+</p>
+
+</td>
+
+</tr>
+<tr>
+
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<h3 align="center">🧠 Quran Sentiment Analysis</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-7C3AED?style=for-the-badge&logo=&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+</p>
+
+<p align="center">Emotion-aware AI that detects user sentiment and recommends relevant Quranic verses for guidance and reflection.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Status-Completed-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Type-AI_NLP-F59E0B?style=flat-square"/>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,16,18,20&height=2&section=header"/>
+
+<h3 align="center">🎨 Dream Oracle</h3>
+
+<p align="center">
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/StackGAN-EF4444?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+</p>
+
+<p align="center">StackGAN-based image generation from text prompts with authentication, Stripe payments, history, and user interactions.</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Status-Completed-10B981?style=flat-square"/>
+<img src="https://img.shields.io/badge/Type-FYP-EF4444?style=flat-square"/>
+</p>
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
+<br/>
+
+## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> &nbsp;Let's Connect
+
+<br/>
+
+<div align="center">
+
+<a href="mailto:muhammadalyaan665@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;&nbsp;
+<a href="https://pk.linkedin.com/in/muhammad-alyaan-amir-2607ba31a"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;&nbsp;
+<a href="https://github.com/AlyaanKhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;&nbsp;
+<a href="https://alyaankhan.github.io/Alyaan_portfolio/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&quote=First%2C%20solve%20the%20problem.%20Then%2C%20write%20clean%2C%20scalable%2C%20and%20maintainable%20code.&author="/>
+
+<br/><br/>
+
+**If you like my work, consider giving a star to my repos!**
+
+<br/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:7C3AED,100:06B6D4&height=120&section=footer"/>
