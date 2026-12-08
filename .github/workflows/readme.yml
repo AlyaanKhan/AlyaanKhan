@@ -1,0 +1,37 @@
+name: redraw profile
+
+on:
+  schedule:
+    - cron: "17 3 * * *"      # 08:17 PKT, every day
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Redraw every SVG
+        env:
+          # GH_TOKEN is a classic PAT with read:user, stored as a repo secret.
+          # Without it the panels still draw, but the numbers stay at zero.
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+        run: python scripts/render.py
+
+      - name: Commit any changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img
+          git diff --staged --quiet && echo "nothing changed" && exit 0
+          git commit -m "chore: redraw profile svgs"
+          git push
