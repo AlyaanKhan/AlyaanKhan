@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fonts import face_css, text_width
 
 LOGIN = "AlyaanKhan"
-SITE = "my-portfolio-ebkl.vercel.app"
+SITE = "alyaan-amir.vercel.app"
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "img")
 
 # ───────────────────────────── palette ─────────────────────────────
